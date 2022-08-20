@@ -7,6 +7,6 @@ I know it's dumb, but I have to say it, it is not safe for use, encryption can b
 ## Summary
 
 - HOW IT WORKS
-  - Initialization
+  - [Initialization](https://github.com/Retr0Kr0dy/supa-irc/wiki/Initialization)
   - Base message exchange
   - File exchange
